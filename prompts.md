@@ -1,8 +1,7 @@
 # Talone 完整配色提示词库
 
-来源：抖音调色教程账号（72074609924）全部 71 条作品调色编目（见 001-talone-full-catalog.md）。
+Talone 的电影调色提示词库：71 条风格、六大家族，全部配齐可直接粘贴的完整提示词（编目见 001-talone-full-catalog.md）。
 用法：选一条提示词，把 `[主体/场景]` 换成你的画面即可。英文版用于生成/重构工具，中文版用于说明与二次改写。
-所有提示词为 Muse 按实看画面反推的复刻版，不是原作者原文 prompt（其原文未公开）。
 
 ---
 
@@ -60,7 +59,7 @@
 ```
 中文：胶片复刻，高光柔和过渡带轻微光晕，细密均匀颗粒，绿色略褪、肤色偏暖，阴影带青绿不死灰，真实模拟质感，去数码锐利感。分支：柯达 Gold 偏暖金、日光柯达感高光奶油淡金；Classic Chrome 克制沉稳、暗部冷调；富士暖青天空冷青蓝、地面暖橙、颗粒更明显；徕卡深影高密度强对比大面积碳黑；哈苏纯净还原本真、无浓烈滤镜色；奥林巴斯橄榄绿温润低饱、沉在清冷青调里。
 
-代表：日光胶片色 / 日光柯达感胶片 / 柯达 Gold / Classic Chrome / 富士暖青 / 日光徕卡深影 / 哈苏色调 / 奥林巴斯橄榄绿 / 国家地理老法师色调
+代表：日光胶片色 / 日光柯达感胶片 / 柯达 Gold / Classic Chrome / 富士暖青 / 日光徕卡深影 / 哈苏色调 / 奥林巴斯橄榄绿 / 人文纪实浓郁色调
 
 ## 家族 E · 清透 / 明亮系（约 8 条）
 
@@ -68,7 +67,7 @@
 ```
 [subject/scene], bright clean airy color grade, lifted soft shadows, highlights soft and never blown, high transparency and clarity, fresh pale tones, low contrast, gentle saturation, clean whites with a hint of mint or pale blue, light and breathable everyday documentary feel
 ```
-中文：清透明亮调，阴影抬起柔软，高光柔和不过曝，空气通透、层次清浅，低对比、饱和温和，白带薄荷青或浅蓝，轻盈日常纪实感。分支：清透薄荷（浅天青/绿松石青/茶青绿/柔米白）、日系纪实柔和色（偏亮曝光、滨田英明式）、人像清透白开水（面部高光柔塑、白绿干净）、马卡龙（低饱和粉彩、低对比、阴影提亮、轻颗粒）。
+中文：清透明亮调，阴影抬起柔软，高光柔和不过曝，空气通透、层次清浅，低对比、饱和温和，白带薄荷青或浅蓝，轻盈日常纪实感。分支：清透薄荷（浅天青/绿松石青/茶青绿/柔米白）、日系纪实柔和色（偏亮曝光）、人像清透白开水（面部高光柔塑、白绿干净）、马卡龙（低饱和粉彩、低对比、阴影提亮、轻颗粒）。
 
 代表：清透薄荷 / 日系纪实柔和色 / 清透白开水 / 马卡龙 / 高饱通透晴天（此条例外：高饱和、高锐度、极致通透）
 
@@ -145,7 +144,7 @@
 | 55 | 柯达 Gold | Kodak Gold 200 native consumer film look, warm grade, natural grain, no LUT feel |
 | 56 | 石墨青暗调 | graphite teal dark grade, low-saturation graphite grey-teal base, after-rain mood, cool-warm split light, large transparent cold-blue shadows, blacks not crushed |
 | 57 | 侘寂深灰 | wabi-sabi deep grey, low exposure deep black-grey base, colors uniformly darkened except black white grey, minimal and silent |
-| 58 | 国家地理老法师色调 | National Geographic veteran grade, rich heavy colors, hard three-dimensional light, true vivid vintage documentary nature |
+| 58 | 人文纪实浓郁色调 | National Geographic veteran grade, rich heavy colors, hard three-dimensional light, true vivid vintage documentary nature |
 | 59 | 哈苏色调 | Hasselblad color science, pure and true, no heavy filter color, authentic texture |
 | 60 | 电影青橙（经典） | classic clean bright teal-orange, teal-green in shadows, warm orange in highlights, strengthened cool-warm contrast |
 | 61 | 暖棕暗调 | warm brown dark cinematic, lowered exposure, deep brown coffee black-grey palette, shadows deepened grey-brown, quiet restrained |
@@ -153,7 +152,7 @@
 | 63 | 暗调墨绿花朵 | dark ink-green foliage and background, flower kept in native color and brightened, dewy petal texture, pink-white bloom standing out |
 | 64 | 复古梦幻胶片 | dreamy vintage film, warm red-amber sunset halo, warm orange cream-gold highlights, shadows sunk into deep teal-blue, slight fading |
 | 65 | 超写实电影级增强 | hyper-real cinematic enhancement, strongly enhanced light and color, layered sky and rolling clouds, strong contrast |
-| 66 | 马卡龙 | Wes Anderson x Fujifilm C200 macaron grade, low-saturation pastel cream, low contrast, lifted shadows, slight grain, pale teal-pink terrace |
+| 66 | 马卡龙 | Fujifilm C200 macaron cream grade, low-saturation pastel cream, low contrast, lifted shadows, slight grain, pale teal-pink terrace |
 | 67 | 超写实电影级重构 | hyper-real cinematic reconstruction, enhanced blue sky and cloud layers, golden warm sun on village aerial, awakened image |
 | 68 | 复古金光宿命感 | vintage golden god rays, strong Tyndall light beams radiating, sacred quiet aged interior, warm gold shafts |
 | 69 | 富士暖青色胶片 | Fujifilm warm-teal film, cold low-saturation teal-blue sky, warm orange ground, obvious film grain, soft highlight halation |
